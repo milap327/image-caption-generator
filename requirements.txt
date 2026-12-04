@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+pillow
+torch
+transformers>=4.40,<5

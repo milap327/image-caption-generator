@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.vscode/
+*.pt
+*.pth
+captions.csv
+sample_images/*
+!sample_images/.gitkeep
